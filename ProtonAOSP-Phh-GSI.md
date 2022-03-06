@@ -9,10 +9,10 @@ OTA isnt implemented for now.
 #### Changelog
 
 **06/03/2021** <br>
-- Initial Build <br>
+- Initial Build based on Proton AOSP v12.2.3 <br>
 
 **06/03/2021(2nd release)** <br>
-- Remove phhsu from all builds <br>
+- Removed phhsu from all builds <br>
 - Added vndklite variants <br>
 
 
