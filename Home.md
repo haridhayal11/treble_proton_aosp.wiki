@@ -19,7 +19,7 @@ GSI will be updated when Phh releases an update.
 
 #### Reporting Bugs
 Before you report any bug,
-1) Flash [AOSP GSI from phhusson](https://github.com/phhusson/treble_experimentations/releases)
+1) Flash [AOSP GSI from phhusson](https://github.com/phhusson/treble_experimentations/releases) and check if the bug is present on that.
 2) If the issue is **NOT** present on AOSP GSI then report it [here](https://github.com/haridhayal11/treble_proton_aosp/issues) or on [Telegram](https://t.me/+HaJyLljCORQwODM9)
 
 #### Credits
