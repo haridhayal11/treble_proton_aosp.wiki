@@ -6,6 +6,16 @@ OTA isnt implemented for now.
 [Changelog/Download](https://builds.haridhayal.workers.dev/ProtonAOSP/) (Refresh the page if it says unavailable) <br>
 [Telegram Group](https://t.me/+HaJyLljCORQwODM9)
 
+#### Changelog
+
+**06/03/2021** <br>
+- Initial Build <br>
+
+**06/03/2021(2nd release)** <br>
+- Remove phhsu from all builds <br>
+- Added vndklite variants <br>
+
+
 #### Variants
 **a64_bgN**   - ARM 32-bit with 64-bit binder, With GAPPS & Secure (no phhsu) <br>
 **a64_bvN**   - ARM 32-bit with 64-bit binder, Vanilla (no GAPPS) & Secure (no phhsu) <br>
@@ -16,11 +26,6 @@ OTA isnt implemented for now.
 **vndklite-a64_bvN**   - ARM 32-bit with 64-bit binder, vndklite (R/W System), Vanilla (no GAPPS) & Secure (no phhsu) <br>
 **vndklite-arm64_bgN** - ARM 64-bit, vndklite (R/W System) With GAPPS & Secure (no phhsu) <br>
 **vndklite-arm64_bvN** - ARM 64-bit, vndklite (R/W System) With Vanilla (no GAPPS) & Secure (no phhsu) <br>
-
-#### If you want to install Magisk for some reason. Phh Superuser works fine for me though.
-1) Boot into the system.
-2) Go to Settings --> Phh-settings --> Misc --> Press on Secure.
-3) Reboot to recovery and Flash Magisk.
 
 #### Reporting Bugs
 Before you report any bug,
