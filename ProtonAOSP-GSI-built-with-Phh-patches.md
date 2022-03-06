@@ -1,5 +1,6 @@
 
-GSI will be updated when Phh releases an update.
+GSI will be updated whenever Phh releases an update.
+OTA isnt implemented for now.
 
 [Screenshots](https://protonaosp.org/screenshots) <br>
 [Changelog/Download](https://builds.haridhayal.workers.dev/ProtonAOSP/) <br>
