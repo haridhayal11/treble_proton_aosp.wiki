@@ -3,7 +3,7 @@ GSI will be updated whenever Phh releases an update.
 OTA isnt implemented for now.
 
 [Screenshots](https://protonaosp.org/screenshots) <br>
-[Changelog/Download](https://builds.haridhayal.workers.dev/ProtonAOSP/) <br>
+[Changelog/Download](https://builds.haridhayal.workers.dev/ProtonAOSP/) (Refresh the page if it says unavailable) <br>
 [Telegram Group](https://t.me/+HaJyLljCORQwODM9)
 
 #### Variants
