@@ -7,11 +7,15 @@ OTA isnt implemented for now.
 [Telegram Group](https://t.me/+HaJyLljCORQwODM9)
 
 #### Variants
-**a64_bgS**   - ARM 32-bit with 64-bit binder, With GAPPS & PHH Superuser <br>
-**a64_bvS**   - ARM 32-bit with 64-bit binder, Vanilla (no GAPPS) & PHH Superuser <br>
-**arm64_bgS** - ARM 64-bit, With GAPPS & PHH Superuser <br>
-**arm64_bvS** - ARM 64-bit, With Vanilla (no GAPPS) & PHH Superuser <br>
+**a64_bgN**   - ARM 32-bit with 64-bit binder, With GAPPS & Secure (no phhsu) <br>
+**a64_bvN**   - ARM 32-bit with 64-bit binder, Vanilla (no GAPPS) & Secure (no phhsu) <br>
+**arm64_bgN** - ARM 64-bit, With GAPPS & Secure (no phhsu) <br>
+**arm64_bvN** - ARM 64-bit, With Vanilla (no GAPPS) & Secure (no phhsu) <br>
 
+**vndklite-a64_bgN**   - ARM 32-bit with 64-bit binder, vndklite (R/W System) , With GAPPS & Secure (no phhsu) <br>
+**vndklite-a64_bvN**   - ARM 32-bit with 64-bit binder, vndklite (R/W System), Vanilla (no GAPPS) & Secure (no phhsu) <br>
+**vndklite-arm64_bgN** - ARM 64-bit, vndklite (R/W System) With GAPPS & Secure (no phhsu) <br>
+**vndklite-arm64_bvN** - ARM 64-bit, vndklite (R/W System) With Vanilla (no GAPPS) & Secure (no phhsu) <br>
 
 #### If you want to install Magisk for some reason. Phh Superuser works fine for me though.
 1) Boot into the system.
