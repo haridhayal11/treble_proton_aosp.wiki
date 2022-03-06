@@ -1,4 +1,3 @@
-# ProtonAOSP GSI built with Phh patches
 
 GSI will be updated when Phh releases an update.
 
