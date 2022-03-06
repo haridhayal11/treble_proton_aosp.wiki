@@ -9,8 +9,9 @@ OTA isnt implemented for now.
 #### Variants
 **a64_bgS**   - ARM 32-bit with 64-bit binder, With GAPPS & PHH Superuser <br>
 **a64_bvS**   - ARM 32-bit with 64-bit binder, Vanilla (no GAPPS) & PHH Superuser <br>
-**arm64_bgS** - ARM 64-bit, With Vanilla (no GAPPS) & PHH Superuser <br>
-**arm64_bvS** - ARM 64-bit, With GAPPS & PHH Superuser <br>
+**arm64_bgS** - ARM 64-bit, With GAPPS & PHH Superuser <br>
+**arm64_bvS** - ARM 64-bit, With Vanilla (no GAPPS) & PHH Superuser <br>
+
 
 #### If you want to install Magisk for some reason. Phh Superuser works fine for me though.
 1) Boot into the system.
