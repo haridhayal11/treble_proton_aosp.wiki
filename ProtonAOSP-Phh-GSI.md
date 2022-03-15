@@ -16,7 +16,7 @@ OTA isnt implemented for now.
 - Added vndklite variants <br>
 
 **15/03/2022** <br>
-- Securized all builds by defaults.
+- Securized all builds by default.
 - Fixed [Sandboxed Playservices](https://protonaosp.org/gapps#compatibility-layer) (vanilla only)
 - Dropped support for a64 builds.
 - md5sums are available as well.
