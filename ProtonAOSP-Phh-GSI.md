@@ -21,6 +21,11 @@ OTA isnt implemented for now.
 - Dropped support for a64 builds.
 - md5sums are available as well.
 
+**24/03/2022** <br>
+- ProtonAOSP v12.3.0 based on Android 12L/12.1
+- Device name and model will be taken from vendor.
+- Synced Changes from phh [v410](https://github.com/phhusson/treble_experimentations/releases/tag/v410) and [v411](https://github.com/phhusson/treble_experimentations/releases/tag/v411).
+- Reduced size of non-vndklite variants.
 
 #### Variants
 **arm64_bgN** - ARM 64-bit, With GAPPS & Secure (no phhsu) <br>
